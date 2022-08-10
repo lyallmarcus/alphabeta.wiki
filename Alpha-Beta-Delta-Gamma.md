@@ -56,6 +56,8 @@ Mac Mini to Screen via USB (screen power)
 
 **USING TEAMVIEWER**
 
+The Mac Mini user name is Marcus, The password is 1212
+
 The Mac Mini has been set up with Teamviewer, so it can be remotely managed.
 Password hint: Glasgow
 
