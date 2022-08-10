@@ -1,6 +1,30 @@
 **EQUIPMENT LIST FOR INSTALLATION:**
 
-Mac Mini:
+4 x Gould Advance 250 Oscilloscopes.
+
+1 x Spare Gould Advance 250 Oscilloscopes.
+
+1 x Mac Mini:
+
+1 x Motu Ultralite Mk3 Audio interface
+
+1 x Hollow Wooden Shelf. 1400mm (w) x 600 (d) x 80 (h)
+
+1 x Framework consisting of BR Aluminium Profiles.
+
+1 x Mac Keyboard and Mouse
+
+1 x Mini Screen
+
+
+
+
+
+8 x BNC Cables with BNC to Phono and Phone to 1/4" Jack adapters
+
+
+
+
 
 
 Displaying my EEG data on four analogue oscilloscopes.
