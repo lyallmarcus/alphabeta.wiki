@@ -6,7 +6,7 @@ Approx: 1530mm (h) x 1460 (w) x 650 (d)
 
 1 x 240v socket. Approx power draw 2a.
 
-SHIPPING LIST:
+**SHIPPING LIST:**
 
 2 x Flight Cases containing Oscilloscopes, electronics and cables.
 
