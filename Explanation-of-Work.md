@@ -1,6 +1,6 @@
 This installation shows my EEG data, as recorded at UCL's Institute of Neurology, using a 128-electrode EEG machine.
 
-During the recording session I asked my assistant and Prof James Kilner to stimulate my brain in different ways.
+During the recording session I asked my assistant Cecile Lebon and Prof James Kilner to stimulate my brain in different ways.
 This included listening to ASMR audio tracks and music, drawing a picture, having a conversation, being asked to think about various subjects, ranging from family to maths equations, and being poked with sticks and stroked with feathers.
 
 We made a series of recordings which were then analysed by Prof James Kilner.
