@@ -1,4 +1,4 @@
-MAINTENANCE:
+**LINING UP THE SCOPES**
 
 The scopes are liable to drift over time. Also, the knobs on the front of the scopes are very tempting for people to touch.
 There is a switch on the right side of the wooden shelf which switches between 'display' mode and 'lineup mode'.
@@ -13,6 +13,12 @@ CH 2 Volts/CM Gain (adjusts horizontal scale)
 
 Arrows up and down (adjusts vertical position)
 
+**OTHER CONTROLS:**
+
 Focus knobs         (sets focus, works like a camera lens, turn to get a sharp image)
 
 Intensity           (should be set to one o'clock position, but due to different ages of scope, try to balance the brightness of all four)
+
+The other knobs should be set like this 
+
+
