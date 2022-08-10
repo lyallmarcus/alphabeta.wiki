@@ -23,6 +23,7 @@ This can be any audio interface that uses DC coupling. These include MOTU and Pr
 The idea is that all the electronics and power distro are contained within the plinth.
 
 **Mains setup:**
+
 An IEC distro block provides power to the Mac Mini, Audio interface and to the relay switch.
 
 The oscilloscopes are plugged into a second distro block that plugs into the relay switch.
@@ -35,6 +36,7 @@ Leaving the oscilloscopes on with no signal going to them can damage them.
 So the default setting should be that the oscilloscopes are turned off until the installation turns them on.
 
 **Other Connections**
+
 Ideally, the computer should be connected to the internet via a wired ethernet connector.
 This allows the computer to be managed remotely via Teamviewer.
 
