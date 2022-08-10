@@ -47,10 +47,7 @@ Approx: 1530mm (h) x 1460 (w) x 650 (d)
 
 
 
-Displaying my EEG data on four analogue oscilloscopes.
 
-
-Equipment Involved:
 
 **Computer:**
 Mac Mini (2011) running Touchdesigner Build 12380
@@ -107,5 +104,8 @@ Password hint: Glasgow
 
 
 
+
+
+Displaying my EEG data on four analogue oscilloscopes.
 
 
