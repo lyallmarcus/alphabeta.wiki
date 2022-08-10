@@ -4,6 +4,11 @@ The installation has been designed to run continuously. It does not need to be t
 The scopes will turn on and off automatically via the computer.
 Please leave the installation plugged in at all times. 
 
+The scopes are vintage electronic items and may fail at some point.
+There is a spare scope, and all of the scopes are interchangeable. 
+
+Each scope needs power from the plugs at the back of the plinth and two signal cables, which will be marked.
+
 
 
 
