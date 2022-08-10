@@ -54,7 +54,7 @@ Mac Mini to Screen via HDMI to mini HDMI cable.
 Mac Mini to Screen via USB (screen power)
 
 
-**USING TEAMVIEWER**
+**REMOTE MANAGEMENT**
 
 The Mac Mini user name is Marcus, The password is 1212
 
