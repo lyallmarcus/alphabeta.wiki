@@ -1,3 +1,11 @@
+**GENERAL MAINTENANCE**
+The installation has been designed to run continuously. It does not need to be turned on and off.
+The scopes will turn on and off automatically via the computer.
+Please leave the installation plugged in at all times. 
+
+
+
+
 **LINING UP THE SCOPES**
 
 The scopes are liable to drift over time. Also, the knobs on the front of the scopes are very tempting for people to touch.
