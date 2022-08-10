@@ -41,8 +41,11 @@ Ideally, the computer should be connected to the internet via a wired ethernet c
 This allows the computer to be managed remotely via Teamviewer.
 
 Mac Mini to MOTU Ultralite via a firewire 800 to 400 cable.
+
 Mac Mini to Keyboard and Mouse via USB
+
 Mac Mini to Screen via HDMI to mini HDMI cable.
+
 Mac Mini to Screen via USB (screen power)
 
 
