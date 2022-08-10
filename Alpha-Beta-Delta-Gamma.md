@@ -1,3 +1,8 @@
+**EQUIPMENT LIST FOR INSTALLATION:**
+
+Mac Mini:
+
+
 Displaying my EEG data on four analogue oscilloscopes.
 
 
@@ -47,6 +52,12 @@ Mac Mini to Keyboard and Mouse via USB
 Mac Mini to Screen via HDMI to mini HDMI cable.
 
 Mac Mini to Screen via USB (screen power)
+
+
+**USING TEAMVIEWER**
+
+The Mac Mini has been set up with Teamviewer, so it can be remotely managed.
+Password hint: Glasgow
 
 
 
