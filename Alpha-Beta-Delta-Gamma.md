@@ -25,6 +25,12 @@ The oscilloscopes are plugged into a second distro block that plugs into the rel
 This means that the power for the oscilloscopes can be controlled from the Touchdesigner patch.
 This is done for two reasons.
 
+1) To time the oscilloscopes coming on and off at specified times.
+2) If the installation crashes, no audio will go to the oscilloscopes. 
+Leaving the oscilloscopes on with no signal going to them can damage them. 
+So the default setting should be that the oscilloscopes are turned off until the installation turns them on.
+
+
 
 
 
