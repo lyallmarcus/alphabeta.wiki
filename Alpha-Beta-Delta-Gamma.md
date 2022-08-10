@@ -5,20 +5,24 @@ Equipment Involved:
 
 **Computer:**
 Mac Mini (2011) running Touchdesigner Build 12380
+The patch will run on any post 2011 Mac or PC.
 
-**8 Channel Audio Interface (using a MOTU traveller w firewire)**
+**8 Channel Audio Interface**
+
+Currently using a MOTU Ultralite Mk3 Firewire.
 This can be any audio interface that uses DC coupling. These include MOTU and Presonus Studio interfaces.
 
 
-Arduino Uno 
+**Arduino Uno **
 (running patch to be added to repository)
 
-Mains Relay Switch (SF Innovations Mains Switch Widget)
+**Mains Relay Switch **
+(SF Innovations Mains Switch Widget)
 
 
 The idea is that all the electronics and power distro are contained within the plinth.
 
-Mains:
+**Mains setup:**
 An IEC distro block provides power to the Mac Mini, Audio interface and to the relay switch.
 
 The oscilloscopes are plugged into a second distro block that plugs into the relay switch.
@@ -30,6 +34,14 @@ This is done for two reasons.
 Leaving the oscilloscopes on with no signal going to them can damage them. 
 So the default setting should be that the oscilloscopes are turned off until the installation turns them on.
 
+**Other Connections**
+Ideally, the computer should be connected to the internet via a wired ethernet connector.
+This allows the computer to be managed remotely via Teamviewer.
+
+Mac Mini to MOTU Ultralite via a firewire 800 to 400 cable.
+Mac Mini to Keyboard and Mouse via USB
+Mac Mini to Screen via HDMI to mini HDMI cable.
+Mac Mini to Screen via USB (screen power)
 
 
 
