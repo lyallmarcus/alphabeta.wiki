@@ -1,3 +1,15 @@
+**DIMENSIONS**
+
+Approx: 1530mm (h) x 1460 (w) x 650 (d)
+
+**Power Requirements:**
+
+1 x 240v socket. Approx power draw 2a.
+
+
+
+
+
 **EQUIPMENT LIST FOR INSTALLATION:**
 
 4 x Gould Advance 250 Oscilloscopes.
